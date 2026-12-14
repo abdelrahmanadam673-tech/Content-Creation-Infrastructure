@@ -1,0 +1,8 @@
+# مكتبات بايثون المطلوبة لقوالب المستودع (كلها مجانية ومفتوحة المصدر)
+# التسطيب:  pip install -r requirements.txt
+
+# تحويل النص لصوت (قالب Audio/script_to_voiceover.py)
+piper-tts>=1.2.0
+
+# تحويل الصوت لترجمة (قالب Video_Automation/voiceover_to_subtitles.py)
+faster-whisper>=1.0.0
